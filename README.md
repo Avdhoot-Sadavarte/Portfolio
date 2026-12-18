@@ -5,7 +5,7 @@
 
 ### *The west is wild. So is my imagination.*
 
-A cinematic, **Red Dead Redemption 2 inspired** one-page developer portfolio, built with nothing but HTML, CSS and vanilla JavaScript.
+A cinematic, **Red Dead Redemption 2 inspired** one-page developer portfolio, Visit it- https://blue-union-a41d.avdhoot.workers.dev/  
 
 </div>
 ---
